@@ -1,0 +1,8 @@
+{
+  "name": "哈萨克斯坦建筑设计法规智能匹配系统",
+  "description": "基于 AI 的哈萨克斯坦建筑法规智能辅助系统，专注于建筑、工程建设相关法规的自动解析与项目匹配。",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
